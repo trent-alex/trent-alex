@@ -1,9 +1,8 @@
 
 # TLDR: 
-📌Check out [Giddy-About-Email](https://github.com/trent-alex/GiddyAboutEmail)  I started a PivotalLift.com and the inbox became a problem. So I built a solution: a serverless NLP pipeline on AWS that triages email automatically using a fine-tuned DistilBERT model. No Sagemaker = kept the costs honest. Built it because I needed it. Learned what I needed to build it.
+📌Check out [Local Agent Radio](https://github.com/trent-alex/local-agent-radio)  This has been a crazy year in AI agents. I found myself running frontier and open-weight models side by side, using different models as adversaries, critics, and security monitors. Yet getting them to communicate across providers was unnecessarily difficult. The radio seemed a logical step, **slack for my agents.**  The agents communicate as they work: They share, discuss, debate. Thus radio was born. It's an evolving prototype, with the messaging and persistence foundations in place. The broader goal is simple: let agents communicate as they work.
 
-📌Check out [Hybrid-dispatch](https://github.com/trent-alex/hybrid-dispatch),  This is a routing system that scores prompt complexity and dispatches between local Ollama models and Claude automatically. 
-Simple tasks stay local and free. Complex ones escalate to cloud. Built-in recursive agent decomposes hard problems into solvable pieces. Match the asset to the task.
+📌Check out [meowkit-s3-firmware](https://github.com/trent-alex/meowkit-s3-firmware),  Lately I've been enjoying getting closer to the hardware and seeing what can be squeezed onto the edge.  This is my experimental fork of the MeowKit-S3 firmware, where I'm exploring sensor-driven applications and TinyML on an ESP32-S3. The fun is in working within the constraints: limited memory, limited processing power, and figuring out what can run locally.
 
 📌Check out [Working-with-Legacy-Ada](https://github.com/trent-alex/Working-With-Legacy-Ada).  I joined a evergreen defense contractor. As such they have a large older code base. This my application of Working with Legacy Code by Feathers implemented with Ada.
 
