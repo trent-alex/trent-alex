@@ -4,7 +4,7 @@
 
 📌Check out [meowkit-s3-firmware](https://github.com/trent-alex/meowkit-s3-firmware),  Lately I've been enjoying getting closer to the hardware and seeing what can be squeezed onto the edge.  This is my experimental fork of the MeowKit-S3 firmware, where I'm exploring sensor-driven applications and TinyML on an ESP32-S3. The fun is in working within the constraints: limited memory, limited processing power, and figuring out what can run locally.
 
-📌Check out [Working-with-Legacy-Ada](https://github.com/trent-alex/Working-With-Legacy-Ada).  I joined a evergreen defense contractor. As such they have a large older code base. This my application of Working with Legacy Code by Feathers implemented with Ada.
+📌Check out [Working-with-Legacy-Ada](https://github.com/trent-alex/Working-With-Legacy-Ada).  I joined a evergreen defense contractor. As such they have a large older code base. This is my application of Working with Legacy Code by Feathers implemented with Ada.
 
 
 # 💫 About Me:
